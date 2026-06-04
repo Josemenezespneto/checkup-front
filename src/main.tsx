@@ -1,10 +1,7 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.tsx'
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { AppProviders } from './provider/provider.tsx';
+import { AppProviders } from './provider/provider';
+import { App } from './App';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
@@ -14,9 +11,3 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
     </AppProviders>
   </React.StrictMode>,
 );
-
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
