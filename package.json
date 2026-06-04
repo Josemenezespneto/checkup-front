@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
- "dependencies": {
+  "dependencies": {
     "@heroui/react": "latest",
     "@heroui/styles": "latest",
     "@tailwindcss/vite": "^4.3.0",
